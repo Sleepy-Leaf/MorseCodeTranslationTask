@@ -1,0 +1,5 @@
+I tested this with my personal Kali VM
+Run 'python3 task.py'
+It will stay open and continuously listen for incoming TCP connections
+Then run taskclient.py on your host/client machine, 'python taskclient.py'
+Enter yout servers IP address, and it should just work
